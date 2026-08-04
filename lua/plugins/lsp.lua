@@ -8,6 +8,12 @@ return {
 			vim.lsp.enable('pyright')
 			vim.lsp.enable('bashls')
 			vim.lsp.enable('lua_ls')
+			vim.lsp.config['clangd'] = {
+				cmd = {
+					"clangd",
+					"--header-insertion=never",
+				},
+			}
 			vim.lsp.config['lua_ls'] = {
 				-- 从:h lsp抄的配置
 				-- 记得跑：
