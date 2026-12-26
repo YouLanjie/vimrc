@@ -177,7 +177,7 @@ function! OrgShowChapterQF(...)
 				\ 'bufnr': bufnr('%'),
 				\ 'lnum': lnum,
 				\ 'col': 1,
-				\ 'text': substitute(line, '^\s*', '', '') 
+				\ 'text': substitute(line, '^\s*', '', '')
 				\ }) " 去除缩进供显示
 		endif
 	endfor
